@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmap xmlns:dcterms="http://purl.org/dc/terms/" xmlns="http://cmap.ihmc.us/xml/cmap/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
+    <res-meta>
+        <dc:title>Self-centred Concept Map</dc:title>
+        <dcterms:created>2025-12-18T12:15:00-05:00</dcterms:created>
+        <dcterms:modified>2025-12-18T12:15:00-05:00</dcterms:modified>
+        <dc:language>en-CA</dc:language>
+        <dc:format>x-cmap/x-storable</dc:format>
+        <dc:publisher>FIHMC CmapTools 6.04</dc:publisher>
+        <dc:source>cmap:2196LY3NS-1RXMBXD-1:1JL746MW7-10G1H5S-Y:225Y6H9SB-14G6B50-1P3</dc:source>
+    </res-meta>
+    <map width="475" height="228">
+        <concept-list>
+            <concept id="P1" label="Part 1"/>
+            <concept id="P6" label="Part 6"/>
+            <concept id="P5" label="Part 5"/>
+            <concept id="P4" label="Part 4"/>
+            <concept id="P3" label="Part 3"/>
+            <concept id="P2" label="Part 2"/>
+        </concept-list>
+        <linking-phrase-list>
+            <linking-phrase id="L7" label="protects"/>
+            <linking-phrase id="L5" label="suppresses"/>
+            <linking-phrase id="L4" label="helps"/>
+            <linking-phrase id="L3" label="protects"/>
+            <linking-phrase id="L2" label="polarized with"/>
+            <linking-phrase id="L1" label="protects"/>
+        </linking-phrase-list>
+        <connection-list>
+            <connection id="225Y6H9RB-1XB0TG0-1LJ" from-id="L3" to-id="P1"/>
+            <connection id="225Y6H9RC-SCKTD4-1LM" from-id="P6" to-id="L5"/>
+            <connection id="225Y6H9RC-1662714-1LN" from-id="L5" to-id="P2"/>
+            <connection id="225Y6H9RB-18P9QYW-1LK" from-id="P5" to-id="L4"/>
+            <connection id="225Y6H9RB-1T7W1X9-1LH" from-id="P4" to-id="L3"/>
+            <connection id="225Y6H9RB-1SDMLLB-1LG" from-id="L2" to-id="P2"/>
+            <connection id="225Y6H9R9-G04YWK-1LD" from-id="L1" to-id="P1"/>
+            <connection id="225Y6H9RB-RH86BB-1LL" from-id="L4" to-id="P2"/>
+            <connection id="225Y6H9RC-XSDRHW-1LP" from-id="P3" to-id="L7"/>
+            <connection id="225Y6H9R9-1KH88K6-1LC" from-id="P2" to-id="L1"/>
+            <connection id="225Y6H9RC-14B4HW9-1LQ" from-id="L7" to-id="P1"/>
+            <connection id="225Y6H9R9-159GVSM-1LF" from-id="P3" to-id="L2"/>
+        </connection-list>
+        <concept-appearance-list>
+            <concept-appearance id="P1" x="330" y="320" width="52" height="25"/>
+            <concept-appearance id="P6" x="420" y="120" width="52" height="25"/>
+            <concept-appearance id="P5" x="240" y="120" width="52" height="25"/>
+            <concept-appearance id="P4" x="540" y="220" width="52" height="25"/>
+            <concept-appearance id="P3" x="120" y="220" width="52" height="25"/>
+            <concept-appearance id="P2" x="330" y="220" width="52" height="25"/>
+        </concept-appearance-list>
+        <linking-phrase-appearance-list>
+            <linking-phrase-appearance id="L7" x="180" y="304" width="51" height="13"/>
+            <linking-phrase-appearance id="L5" x="420" y="180" width="69" height="11"/>
+            <linking-phrase-appearance id="L4" x="300" y="180" width="34" height="14"/>
+            <linking-phrase-appearance id="L3" x="480" y="250" width="51" height="13"/>
+            <linking-phrase-appearance id="L2" x="220" y="250" width="86" height="14"/>
+            <linking-phrase-appearance id="L1" x="330" y="270" width="51" height="13"/>
+        </linking-phrase-appearance-list>
+        <connection-appearance-list>
+            <connection-appearance id="225Y6H9RB-1XB0TG0-1LJ" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RC-SCKTD4-1LM" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RC-1662714-1LN" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RB-18P9QYW-1LK" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RB-1T7W1X9-1LH" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RB-1SDMLLB-1LG" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9R9-G04YWK-1LD" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RB-RH86BB-1LL" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RC-XSDRHW-1LP" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9R9-1KH88K6-1LC" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9RC-14B4HW9-1LQ" from-pos="center" to-pos="center"/>
+            <connection-appearance id="225Y6H9R9-159GVSM-1LF" from-pos="center" to-pos="center"/>
+        </connection-appearance-list>
+        <style-sheet-list/>
+        <extra-graphical-properties-list>
+            <properties-list id="225Y6H9SB-14G6B50-1P3">
+                <property key="StyleSheetGroup_0" value="//*@!#$%%^&amp;*()() No Grouped StyleSheets @"/>
+            </properties-list>
+        </extra-graphical-properties-list>
+    </map>
+</cmap>

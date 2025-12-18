@@ -30,29 +30,35 @@
       <linking-phrase id="L3" label="protects"/>
       <linking-phrase id="L4" label="helps"/>
       <linking-phrase id="L5" label="suppresses"/>
+      <linking-phrase id="L6" label="protects"/>
     </linking-phrase-list>
 
     <!-- ================= CONNECTIONS ================= -->
     <connection-list>
-      <!-- P1 -> protects -> P2 -->
-      <connection from-id="P1" to-id="L1"/>
-      <connection from-id="L1" to-id="P2"/>
+      <!-- P2 -protects-> P1 -->
+      <connection from-id="P2" to-id="L1"/>
+      <connection from-id="L1" to-id="P1"/>
 
-      <!-- P3 <- polarized with <- P1 -->
+      <!-- P3 <-polarized with-> P2 -->
       <connection from-id="P3" to-id="L2"/>
-      <connection from-id="L2" to-id="P1"/>
+      <connection from-id="L2" to-id="P2"/>
 
-      <!-- P4 -> protects -> P2 -->
+
+      <!-- P4 -protects-> P1 -->
       <connection from-id="P4" to-id="L3"/>
-      <connection from-id="L3" to-id="P2"/>
+      <connection from-id="L3" to-id="P1"/>
 
-      <!-- P5 -> helps -> P2 -->
+      <!-- P5 -helps-> P2 -->
       <connection from-id="P5" to-id="L4"/>
       <connection from-id="L4" to-id="P2"/>
 
       <!-- P6 -> suppresses -> P2 -->
       <connection from-id="P6" to-id="L5"/>
       <connection from-id="L5" to-id="P2"/>
+
+      <!-- P3 -protects-> P1 -->
+      <connection from-id="P3" to-id="L6"/>
+      <connection from-id="L6" to-id="P1"/>
     </connection-list>
 
     <!-- ============== APPEARANCE / LAYOUT ============== -->
@@ -76,6 +82,7 @@
       <linking-phrase-appearance id="L3" x="480" y="250"/>
       <linking-phrase-appearance id="L4" x="300" y="180"/>
       <linking-phrase-appearance id="L5" x="420" y="180"/>
+      <linking-phrase-appearance id="L6" x="180" y="304"/>
     </linking-phrase-appearance-list>
 
   </map>

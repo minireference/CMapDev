@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmap xmlns="http://cmap.ihmc.us/xml/cmap/"
+      xmlns:dc="http://purl.org/dc/elements/1.1/"
+      xmlns:dcterms="http://purl.org/dc/terms/">
+
+  <res-meta>
+    <dc:title>Self-centred Concept Map</dc:title>
+    <dc:format>x-cmap/text-xml</dc:format>
+    <dc:language>en-CA</dc:language>
+    <dcterms:created>2025-12-18T12:15:00-05:00</dcterms:created>
+    <dcterms:modified>2025-12-18T12:15:00-05:00</dcterms:modified>
+  </res-meta>
+
+  <map width="700" height="500">
+
+    <!-- ================= CONCEPTS ================= -->
+    <concept-list>
+      <concept id="P1" label="Part 1"/>
+      <concept id="P2" label="Part 2"/>
+      <concept id="P3" label="Part 3"/>
+      <concept id="P4" label="Part 4"/>
+      <concept id="P5" label="Part 5"/>
+      <concept id="P6" label="Part 6"/>
+    </concept-list>
+
+    <!-- ============== LINKING PHRASES ============== -->
+    <linking-phrase-list>
+      <linking-phrase id="L1" label="protects"/>
+      <linking-phrase id="L2" label="polarized with"/>
+      <linking-phrase id="L3" label="protects"/>
+      <linking-phrase id="L4" label="helps"/>
+      <linking-phrase id="L5" label="suppresses"/>
+    </linking-phrase-list>
+
+    <!-- ================= CONNECTIONS ================= -->
+    <connection-list>
+      <!-- P1 -> protects -> P2 -->
+      <connection from-id="P1" to-id="L1"/>
+      <connection from-id="L1" to-id="P2"/>
+
+      <!-- P3 <- polarized with <- P1 -->
+      <connection from-id="P3" to-id="L2"/>
+      <connection from-id="L2" to-id="P1"/>
+
+      <!-- P4 -> protects -> P2 -->
+      <connection from-id="P4" to-id="L3"/>
+      <connection from-id="L3" to-id="P2"/>
+
+      <!-- P5 -> helps -> P2 -->
+      <connection from-id="P5" to-id="L4"/>
+      <connection from-id="L4" to-id="P2"/>
+
+      <!-- P6 -> suppresses -> P2 -->
+      <connection from-id="P6" to-id="L5"/>
+      <connection from-id="L5" to-id="P2"/>
+    </connection-list>
+
+    <!-- ============== APPEARANCE / LAYOUT ============== -->
+    <concept-appearance-list>
+      <!-- Centre -->
+      <concept-appearance id="P2" x="330" y="220" width="140" height="40"/>
+
+      <!-- Below -->
+      <concept-appearance id="P1" x="330" y="320" width="140" height="40"/>
+
+      <!-- Around -->
+      <concept-appearance id="P3" x="120" y="220" width="140" height="40"/>
+      <concept-appearance id="P4" x="540" y="220" width="140" height="40"/>
+      <concept-appearance id="P5" x="240" y="120" width="140" height="40"/>
+      <concept-appearance id="P6" x="420" y="120" width="140" height="40"/>
+    </concept-appearance-list>
+
+    <linking-phrase-appearance-list>
+      <linking-phrase-appearance id="L1" x="330" y="270"/>
+      <linking-phrase-appearance id="L2" x="220" y="250"/>
+      <linking-phrase-appearance id="L3" x="480" y="250"/>
+      <linking-phrase-appearance id="L4" x="300" y="180"/>
+      <linking-phrase-appearance id="L5" x="420" y="180"/>
+    </linking-phrase-appearance-list>
+
+  </map>
+</cmap>
+
